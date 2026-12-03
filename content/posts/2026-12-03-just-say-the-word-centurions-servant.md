@@ -30,8 +30,8 @@ description: "యేసు, 'వెళ్లు! నీవు విశ్వస
 
 ఇంకా చదవండి:
 
+- [శతాధిపతి సేవకుడు: ఒక్క మాట చెప్పండి — Matthew 8:5-13](https://jonathanmccallum-te.pages.dev/2026/11/24/the-centurions-servant/)
 - [కనానీయ స్త్రీ: కుక్కలు కూడా ముక్కలు తింటాయి](https://jonathanmccallum-te.pages.dev/2026/11/24/the-canaanite-woman/)
 - [సేవకుడైన రాజు — ఆయన వారి పాదములు కడిగాడు](https://jonathanmccallum-te.pages.dev/2026/11/24/the-servant-king/)
 - [క్షమించని సేవకుడు: ఎంతో క్షమ పొంది, కొంత ఇచ్చాడు](https://jonathanmccallum-te.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [కప్పు గుండా దించబడిన పక్షవాత రోగి: వారు అతన్ని కిందకు దించారు](https://jonathanmccallum-te.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [కుష్ఠురోగి స్వస్థత పొందాడు: నేను కోరుకుంటున్నాను](https://jonathanmccallum-te.pages.dev/2026/11/24/the-leper-healed/)
